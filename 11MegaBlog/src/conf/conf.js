@@ -1,9 +1,9 @@
-const conf={
-    appwriteUrl:string(import.meta.env.VITE_APPWRITE_URL),
-    appwriteProjetIdc:string(import.meta.env.VITE_PROJECT_ID),
-    appwriteDatabaseId:string(import.meta.env.VITE_DATABASE_ID),
-    appwriteCollectionId:string(import.meta.env.VITE_COLLECTION_ID),
-    appwriteBuckectId:string(import.meta.env.VITE_BUCKET_ID),
+const conf = {
+    appwriteUrl: String(import.meta.env.VITE_APPWRITE_URL),
+    appwriteProjectId: String(import.meta.env.VITE_PROJECT_ID),
+    appwriteDatabaseId: String(import.meta.env.VITE_DATABASE_ID),
+    appwriteCollectionId: String(import.meta.env.VITE_COLLECTION_ID),
+    appwriteBucketId: String(import.meta.env.VITE_BUCKET_ID),
+};
 
-}
-export default conf
+export default conf;
