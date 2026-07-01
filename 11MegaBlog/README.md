@@ -1,16 +1,143 @@
-# React + Vite
+# ⚛️ React.js Learning Repository
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my React.js learning repository! 🚀
 
-Currently, two official plugins are available:
+This repository contains my React projects, practice code, and notes as I learn modern frontend development.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📌 About
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This repository is dedicated to learning and building applications using React.js.
 
-## Expanding the ESLint configuration
+I'm focusing on:
+- ⚛️ React Fundamentals
+- 🧩 Components
+- 📝 JSX
+- 🎯 Props & State
+- 🔄 Event Handling
+- 🪝 React Hooks
+- 🌐 React Router
+- 📡 API Integration
+- 📂 Project Structure
+- 🎨 Responsive UI
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite
+- Git & GitHub
+
+---
+
+## 📚 Topics Covered
+
+- Introduction to React
+- JSX
+- Functional Components
+- Props
+- State
+- Event Handling
+- Conditional Rendering
+- Lists & Keys
+- Forms
+- useState
+- useEffect
+- useRef
+- React Router
+- Context API
+- API Fetching
+- Custom Hooks
+- Project Deployment
+
+---
+
+## 📁 Folder Structure
+
+```
+React-JS/
+│
+├── Project-01/
+├── Project-02/
+├── Project-03/
+├── Practice/
+├── Notes/
+└── README.md
+```
+
+---
+
+## 🎯 Goal
+
+The goal of this repository is to:
+
+- Learn React from basics to advanced
+- Build real-world projects
+- Improve frontend development skills
+- Understand React best practices
+- Prepare for Software Development roles
+
+---
+
+## 🚀 Getting Started
+
+Clone the repository
+
+```bash
+git clone https://github.com/your-username/react-js.git
+```
+
+Go to the project
+
+```bash
+cd react-js
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 📈 Learning Progress
+
+- [x] React Basics
+- [x] Components
+- [x] Props
+- [x] State
+- [ ] Hooks
+- [ ] React Router
+- [ ] Context API
+- [ ] API Integration
+- [ ] Authentication
+- [ ] Deployment
+
+---
+
+## 🤝 Contributions
+
+This repository is mainly for learning, but suggestions and improvements are always welcome.
+
+---
+
+## 📬 Connect with Me
+
+- GitHub: https://github.com/Aman8076
+- LinkedIn: www.linkedin.com/in/anamika-kumari-523927283
+
+---
+
+⭐ If you find this repository helpful, don't forget to star it!
